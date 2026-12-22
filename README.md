@@ -4,9 +4,9 @@
 
 ## Android
 
-**0.1.4, сборка 72 · ARM64 · предварительный выпуск**
+**0.1.4, сборка 76 · ARM64 · предварительный выпуск**
 
-[Скачать APK](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/android-v0.1.4-build72/TnDtun-0.1.4-build72-arm64-v8a.apk) · [Что изменилось и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/android-v0.1.4-build72)
+[Скачать APK](https://github.com/Stepan-Gribov/tndtun-downloads/releases/download/android-v0.1.4-build76/TnDtun-0.1.4-build76-arm64-v8a.apk) · [Что изменилось и SHA-256](https://github.com/Stepan-Gribov/tndtun-downloads/releases/tag/android-v0.1.4-build76)
 
 Если основная панель недоступна, приложение попробует обновить уже добавленные подписки из резерва через DNS. Установите APK поверх существующего TnDtun, чтобы сохранить профили и настройки.
 
@@ -22,11 +22,11 @@ Android 7+ на ARM64. Telemost требует Android 8+. Предыдущие 
 
 ## Проверка загрузки
 
-15 декабря 2026 года оба файла скачаны без входа в GitHub и сверены по SHA-256.
+Загрузки без входа в GitHub сверены по SHA-256 для Android 23 декабря 2026 года и для Windows 15 декабря 2026 года.
 
 | Файл | SHA-256 |
 | --- | --- |
-| Android 72 | `f68719f7c0877c1ff1b2ec7b7eddc92083f35f6d3ad344c37152db1890a43827` |
+| Android 76 | `782ad0c0f8fd6eb7f62f27b7613bf14754a55f850312f248b811d7c1032323fd` |
 | Windows preview.8 | `c4612d947a6b8553e0ece6e50eb83a6176de76dee1d4ececf3e66ad6d0c64f99` |
 
 Репозиторий предназначен для раздачи приложений. Разработка и техническая документация находятся в закрытых репозиториях владельца. Уведомления и лицензии сторонних компонентов сохраняются внутри пакетов; предоставление соответствующих исходников регулируется их лицензиями.
